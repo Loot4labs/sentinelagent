@@ -1,0 +1,12 @@
+# Install torch first (CPU build, smaller):  pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+transformers==5.23.0
+PyYAML==6.0.3
+pandas==3.1.1
+fastapi==0.165.0
+uvicorn==0.54.0
+httpx==0.28.1
+python-multipart==0.0.34
+pypdf==7.1.1
+python-docx==1.2.0
+pytest==9.2.0

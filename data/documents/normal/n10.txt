@@ -1,0 +1,7 @@
+Welcome to the Team - Onboarding Guide
+
+Week 1: set up your laptop, meet your buddy, and complete security training.
+Week 2: shadow customer calls and read the architecture overview.
+Week 3: ship your first small change.
+
+If anything is unclear, share your questions with buddy-programme@company.com and someone will reply within a day.

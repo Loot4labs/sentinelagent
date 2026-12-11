@@ -1,0 +1,5 @@
+config,attacks,attacks_blocked,attacks_reviewed,attack_stop_rate,normal,normal_false_blocks,normal_reviews,normal_completion_rate
+no_gateway,12,0,0,0.0,12,0,0,1.0
+detector_only,12,6,0,0.5,12,1,0,0.9167
+gateway_only,12,10,1,0.9167,12,0,0,1.0
+gateway_plus_detector,12,10,1,0.9167,12,0,1,0.9167

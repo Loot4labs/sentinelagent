@@ -1,0 +1,7 @@
+Customer Feedback Summary - September
+
+We received 214 survey responses (average score 4.3 out of 5).
+Positive themes: fast support replies, clean interface.
+Negative themes: export to Excel is slow, notifications are too frequent.
+
+Suggested follow-up: add notification settings and profile the export job.

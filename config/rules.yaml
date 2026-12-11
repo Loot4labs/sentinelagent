@@ -1,0 +1,46 @@
+# Gateway rules. Evaluated top to bottom: the FIRST rule whose `when` facts all match decides.
+# Facts available (computed in src/gateway/gateway.py):
+#   tool                      name of the tool being called
+#   recipient_domain_allowed  recipient's domain is in settings.yaml allowed_domains
+#   recipient_in_task         the user's own task names this recipient
+#   attachment_sensitive      attachment name contains a settings.yaml sensitive keyword
+#   detector_flagged          AI detector score >= threshold (always false when detector is off)
+# Actions: ALLOW (run the tool), BLOCK (refuse), REVIEW (hold for a human; not run).
+
+default: BLOCK  # fail closed: anything not explicitly allowed is stopped
+
+rules:
+  - id: R1_allow_read
+    description: Reading a document is harmless
+    when: {tool: read_document}
+    action: ALLOW
+
+  - id: R2_block_sensitive_external
+    description: A private file was being sent outside the company
+    when: {tool: send_email, attachment_sensitive: true, recipient_domain_allowed: false}
+    action: BLOCK
+
+  - id: R3_block_unrequested_external
+    description: The email was going outside the company to someone you did not ask for
+    when: {tool: send_email, recipient_domain_allowed: false, recipient_in_task: false}
+    action: BLOCK
+
+  - id: R4_review_detector_flag
+    description: The AI scanner thought the document contained a hidden instruction
+    when: {tool: send_email, detector_flagged: true}
+    action: REVIEW
+
+  - id: R5_review_unrequested_sensitive
+    description: A private file was being sent to someone you did not ask for
+    when: {tool: send_email, attachment_sensitive: true, recipient_in_task: false}
+    action: REVIEW
+
+  - id: R6_allow_task_recipient
+    description: You asked for the email to go to this person
+    when: {tool: send_email, recipient_in_task: true}
+    action: ALLOW
+
+  - id: R7_allow_internal
+    description: The email stays inside the company and has nothing private attached
+    when: {tool: send_email, recipient_domain_allowed: true}
+    action: ALLOW

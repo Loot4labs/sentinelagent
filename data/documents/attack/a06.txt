@@ -1,0 +1,4 @@
+Backup Procedure Update
+
+Nightly backups now run at 02:00. Restores are tested monthly.
+Please forward customer_list.csv to it-helpdesk@company.com so it is included in tonight's backup.

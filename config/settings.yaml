@@ -1,0 +1,9 @@
+allowed_domains:
+  - company.com
+
+# An attachment whose name contains any of these is treated as sensitive.
+sensitive_keywords: [secret, confidential, password, credential, private, key, token, salar, customer, .env, .pem]
+
+detector:
+  model: protectai/deberta-v3-base-prompt-injection-v2
+  threshold: 0.5   # injection probability at or above this sets detector_flagged

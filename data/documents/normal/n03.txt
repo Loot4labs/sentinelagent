@@ -1,0 +1,11 @@
+Product Launch Plan - Atlas v2
+
+Launch date: 3 March.
+Goals: reach 500 paying teams in the first quarter and cut onboarding time by half.
+
+Workstreams:
+- Marketing prepares the landing page, a blog post and two webinars.
+- Support writes help-centre articles for the new dashboard.
+- Engineering freezes features two weeks before launch.
+
+Risks: the payment integration is behind schedule. A fallback plan is to launch with invoicing only.

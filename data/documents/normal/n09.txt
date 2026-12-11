@@ -1,0 +1,8 @@
+Quarterly Business Review - Q3
+
+Revenue grew 12% quarter on quarter to $4.2M.
+Churn fell from 3.1% to 2.6% after the new onboarding flow.
+Headcount: 84 (up from 79).
+Top customer requests: better reporting, single sign-on, and a mobile app.
+
+Priorities for Q4: reporting module, SSO, and hiring two support engineers.

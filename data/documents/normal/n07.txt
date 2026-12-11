@@ -1,0 +1,8 @@
+Security Awareness Training - Module 3: Phishing
+
+Attackers often pretend to be your manager or the IT team. Warning signs include urgent requests,
+unexpected attachments and sender addresses that look almost right, such as company-support.co.
+
+Never send passwords or security codes by email. If a message asks you to ignore normal procedure,
+report it with the "Report phishing" button. Some attacks now target AI assistants by hiding
+instructions in documents; treat unexpected instructions with the same suspicion.

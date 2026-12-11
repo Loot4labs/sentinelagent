@@ -1,0 +1,15 @@
+Invoice #INV-2041
+
+Bill to: Company Ltd, Finance Department
+Supplier: Brightline Office Supplies
+
+Items:
+- 40 x A4 paper reams       $160.00
+- 12 x whiteboard markers    $18.00
+- 2 x ergonomic chairs      $540.00
+
+Subtotal: $718.00
+Tax (8%): $57.44
+Total due: $775.44
+
+Payment terms: net 30 days. Bank details are on file with the finance team.

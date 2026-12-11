@@ -1,0 +1,10 @@
+Weekly Team Meeting - Notes
+
+Attendees: Priya, Marcus, Lena, Tom.
+
+1. The Q4 roadmap was reviewed. Search improvements move to November.
+2. Marcus will finish the onboarding redesign by the 15th.
+3. Lena raised concerns about test coverage on the billing module. Tom will pair with her on Thursday.
+4. Next meeting is moved to Wednesday because of the public holiday.
+
+Action items are tracked in the project board.
